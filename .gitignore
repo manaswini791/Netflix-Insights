@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Dataset and analysis outputs
+analysis_outputs/*.csv
+*.xlsx
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
